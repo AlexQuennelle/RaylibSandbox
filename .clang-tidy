@@ -1,0 +1,41 @@
+---
+Checks: "-*,
+        bugprone-*,
+        -bugprone-easily-swappable-parameters,
+
+        cert-*,
+        -cert-dcl16-c
+
+        modernize-*,
+        -modernize-use-nodiscard,
+
+        readability-*,
+        -readability-make-member-function-const,
+        -readability-magic-numbers,
+        -readability-braces-around-statements,
+        -readability-uppercase-literal-suffix,
+        -readability-else-after-return,
+        -readability-static-accessed-through-instance,
+        -readability-avoid-const-params-in-decls,
+
+        portability-*,
+
+        performance-*,
+
+        cppcoreguidelines-*,
+        -cppcoreguidelines-avoid-magic-numbers,
+
+        misc-*,
+        -misc-use-internal-linkage,
+"
+WarningsAsErrors: ''
+HeaderFilterRegex: ''
+FormatStyle:     file
+
+CheckOptions:
+  - key: readability-identifier-length.IgnoredVariableNames
+    value: 'x|y|z|i|j'
+  - key: readability-identifier-length.IgnoredParameterNames
+    value: 'x|y|z|i|j|a|b|c'
+  - key: readability-identifier-length.MinimumLoopCounterNameLength
+    value: '1'
